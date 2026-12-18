@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>People-Pleasing Personality &middot; 討好型人格研究文獻日報 &middot; 2026年12月18日</title>
+<meta name="description" content="2026年12月18日 討好型人格研究文獻日報，由 AI 自動彙整 PubMed 最新論文"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<style>
+  :root { --bg: #f6f1e8; --surface: #fffaf2; --line: #d8c5ab; --text: #2b2118; --muted: #766453; --accent: #8c4f2b; --accent-soft: #ead2bf; --card-bg: color-mix(in srgb, var(--surface) 92%, white); }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: radial-gradient(circle at top, #fff6ea 0, var(--bg) 55%, #ead8c6 100%); color: var(--text); font-family: "Noto Sans TC", "PingFang TC", "Helvetica Neue", Arial, sans-serif; min-height: 100vh; overflow-x: hidden; }
+  .container { position: relative; z-index: 1; max-width: 880px; margin: 0 auto; padding: 60px 32px 80px; }
+  header { display: flex; align-items: center; gap: 16px; margin-bottom: 52px; animation: fadeDown 0.6s ease both; }
+  .logo { width: 48px; height: 48px; border-radius: 14px; background: var(--accent); display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0; box-shadow: 0 4px 20px rgba(140,79,43,0.25); }
+  .header-text h1 { font-size: 22px; font-weight: 700; color: var(--text); letter-spacing: -0.3px; }
+  .header-meta { display: flex; gap: 8px; margin-top: 6px; flex-wrap: wrap; align-items: center; }
+  .badge { display: inline-block; padding: 3px 10px; border-radius: 20px; font-size: 11px; letter-spacing: 0.3px; }
+  .badge-date { background: var(--accent-soft); border: 1px solid var(--line); color: var(--accent); }
+  .badge-count { background: rgba(140,79,43,0.06); border: 1px solid var(--line); color: var(--muted); }
+  .badge-source { background: transparent; color: var(--muted); font-size: 11px; padding: 0 4px; }
+  .summary-card { background: var(--card-bg); border: 1px solid var(--line); border-radius: 24px; padding: 28px 32px; margin-bottom: 32px; box-shadow: 0 20px 60px rgba(61,36,15,0.06); animation: fadeUp 0.5s ease 0.1s both; }
+  .summary-card h2 { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.6px; color: var(--accent); margin-bottom: 16px; }
+  .summary-text { font-size: 15px; line-height: 1.8; color: var(--text); }
+  .section { margin-bottom: 36px; animation: fadeUp 0.5s ease both; }
+  .section-title { display: flex; align-items: center; gap: 10px; font-size: 17px; font-weight: 700; color: var(--text); margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+  .section-icon { width: 28px; height: 28px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 14px; flex-shrink: 0; background: var(--accent-soft); }
+  .news-card { background: var(--card-bg); border: 1px solid var(--line); border-radius: 24px; padding: 22px 26px; margin-bottom: 12px; box-shadow: 0 8px 30px rgba(61,36,15,0.04); transition: background 0.2s, border-color 0.2s, transform 0.2s; }
+  .news-card:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(61,36,15,0.08); }
+  .news-card.featured { border-left: 3px solid var(--accent); }
+  .card-header { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+  .rank-badge { background: var(--accent); color: #fff7f0; font-weight: 700; font-size: 12px; padding: 2px 8px; border-radius: 6px; }
+  .emoji-icon { font-size: 18px; }
+  .card-header-row { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .emoji-sm { font-size: 14px; }
+  .news-card h3 { font-size: 15px; font-weight: 600; color: var(--text); margin-bottom: 8px; line-height: 1.5; }
+  .journal-source { font-size: 12px; color: var(--accent); margin-bottom: 8px; opacity: 0.8; }
+  .news-card p { font-size: 13.5px; line-height: 1.75; color: var(--muted); }
+  .utility-reason { font-size: 12px !important; color: var(--accent) !important; opacity: 0.85; margin-top: 4px; }
+  .card-footer { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .tag { padding: 2px 9px; background: var(--accent-soft); border-radius: 999px; font-size: 11px; color: var(--accent); }
+  .news-card a { font-size: 12px; color: var(--accent); text-decoration: none; opacity: 0.7; margin-left: auto; }
+  .news-card a:hover { opacity: 1; }
+  .utility-high { color: #5a7a3a; font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(90,122,58,0.1); border-radius: 4px; }
+  .utility-mid { color: #9f7a2e; font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(159,122,46,0.1); border-radius: 4px; }
+  .utility-low { color: var(--muted); font-size: 11px; font-weight: 600; padding: 2px 8px; background: rgba(118,100,83,0.08); border-radius: 4px; }
+  .utility-sm { font-size: 10px; }
+  .pico-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; padding: 12px; background: rgba(255,253,249,0.8); border-radius: 14px; border: 1px solid var(--line); }
+  .pico-item { display: flex; gap: 8px; align-items: baseline; }
+  .pico-label { font-size: 10px; font-weight: 700; color: #fff7f0; background: var(--accent); padding: 2px 6px; border-radius: 4px; flex-shrink: 0; }
+  .pico-text { font-size: 12px; color: var(--muted); line-height: 1.4; }
+  .keywords-section { margin-bottom: 36px; }
+  .keywords { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+  .keyword { padding: 5px 14px; background: var(--accent-soft); border: 1px solid var(--line); border-radius: 20px; font-size: 12px; color: var(--accent); cursor: default; transition: background 0.2s; }
+  .keyword:hover { background: rgba(140,79,43,0.18); }
+  .topic-section { margin-bottom: 36px; }
+  .topic-row { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+  .topic-name { font-size: 13px; color: var(--muted); width: 120px; flex-shrink: 0; text-align: right; }
+  .topic-bar-bg { flex: 1; height: 8px; background: var(--line); border-radius: 4px; overflow: hidden; }
+  .topic-bar { height: 100%; background: linear-gradient(90deg, var(--accent), #c47a4a); border-radius: 4px; transition: width 0.6s ease; }
+  .topic-count { font-size: 12px; color: var(--accent); width: 24px; }
+  .links-banner { margin-top: 48px; animation: fadeUp 0.5s ease 0.4s both; }
+  .links-banner .link-card { display: flex; align-items: center; gap: 14px; padding: 18px 24px; background: var(--card-bg); border: 1px solid var(--line); border-radius: 24px; text-decoration: none; color: var(--text); transition: all 0.2s; box-shadow: 0 8px 30px rgba(61,36,15,0.04); margin-bottom: 10px; }
+  .links-banner .link-card:hover { border-color: var(--accent); transform: translateY(-2px); box-shadow: 0 12px 40px rgba(61,36,15,0.08); }
+  .links-banner .link-icon { font-size: 28px; flex-shrink: 0; }
+  .links-banner .link-text { font-size: 15px; font-weight: 600; color: var(--text); flex: 1; }
+  .links-banner .link-desc { font-size: 12px; color: var(--muted); font-weight: 400; }
+  .links-banner .link-arrow { font-size: 18px; color: var(--accent); font-weight: 700; }
+  footer { margin-top: 32px; padding-top: 22px; border-top: 1px solid var(--line); font-size: 11.5px; color: var(--muted); display: flex; justify-content: space-between; animation: fadeUp 0.5s ease 0.5s both; }
+  footer a { color: var(--muted); text-decoration: none; }
+  footer a:hover { color: var(--accent); }
+  @keyframes fadeDown { from { opacity: 0; transform: translateY(-16px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+  @media (max-width: 600px) { .container { padding: 36px 18px 60px; } .summary-card, .news-card { padding: 20px 18px; } .pico-grid { grid-template-columns: 1fr; } footer { flex-direction: column; gap: 6px; text-align: center; } .topic-name { width: 80px; font-size: 11px; } }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <div class="logo">🤝</div>
+    <div class="header-text">
+      <h1>People-Pleasing Personality &middot; 討好型人格研究文獻日報</h1>
+      <div class="header-meta">
+        <span class="badge badge-date">📅 2026年12月18日</span>
+        <span class="badge badge-count">📊 5 篇文獻</span>
+        <span class="badge badge-source">Powered by PubMed + NVIDIA AI</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="summary-card">
+    <h2>📋 今日文獻趨勢</h2>
+    <p class="summary-text">今日文獻聚焦於極端創傷情境下的生存順從策略、跨文化社會焦慮的創傷根源，以及數位表徵與簡短介入的臨床應用，凸顯人際迎合在創傷生存與情感調節中的核心角色。</p>
+  </div>
+
+  <div class="section"><div class="section-title"><span class="section-icon">⭐</span>今日精選 TOP Picks</div><div class="news-card featured">
+  <div class="card-header">
+    <span class="rank-badge">#1</span>
+    <span class="emoji-icon">🛡️</span>
+    <span class="utility-high">高實用性</span>
+  </div>
+  <h3>「我會做任何他們想要的，只要不開槍」：加薩地帶以色列兒童人質揭示的綁架者互動動態</h3>
+  <p class="journal-source">The American journal of orthopsychiatry &middot; "I would do whatever they wanted, as long as they didn't shoot me": What do the Israeli children held hostage in Gaza tell us about the dynamic with their captors?</p>
+  <p>質性分析 15 位獲釋兒童人質訪談，揭示極端恐懼下「安撫/順從」作為核心生存策略，展現討好型人格在生命威脅下的適應功能與創傷代價。</p>
+  <div class="pico-grid">
+  <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">15 位曾被哈馬斯挾持近兩個月的以色列兒童人質（獲釋後接受媒體訪談）</span></div>
+  <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">無介入（自然發生的生存應對策略：安撫、順從、行為同步化）</span></div>
+  <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">不同綁架者類型（虐待型 vs. 保護型）引發的不同應對模式</span></div>
+  <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">識別出三大主題：不可預測現實、兩類綁架者輪廓、兒童應對模式；順從策略雙重功能——確保生存但深化創傷羈絆</span></div>
+</div>
+  <p class="utility-reason">💡 提供極端創傷下人際迎合機制的實證基礎，直接指導戰爭創傷兒童的創傷知情照護與複雜性創傷後壓力症候群治療規劃。</p>
+  <div class="card-footer">
+    <span class="tag">創傷</span><span class="tag">複雜性創傷後壓力症候群</span><span class="tag">人際迎合</span><span class="tag">依附關係</span><span class="tag">情感調節</span>
+    <a href="https://pubmed.ncbi.nlm.nih.gov/43203238/" target="_blank" rel="noopener">閱讀原文 →</a>
+  </div>
+</div>
+<div class="news-card featured">
+  <div class="card-header">
+    <span class="rank-badge">#2</span>
+    <span class="emoji-icon">🌍</span>
+    <span class="utility-high">高實用性</span>
+  </div>
+  <h3>超越表象：加拿大與土耳其樣本中童年創傷對社會焦慮的跨文化根源比較</h3>
+  <p class="journal-source">Psychological trauma : theory, research, practice and policy &middot; Beyond the surface: Cross-cultural roots of social anxiety in childhood traumas.</p>
+  <p>跨國研究 1,735 人發現童年創傷透過拒絕敏感、體驗迴避、孤獨中介社會焦慮，文化差異顯著：加拿大樣本各創傷類型均為預測因子，土耳其樣本則以情感忽視為核心。</p>
+  <div class="pico-grid">
+  <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">加拿大（n=959）與土耳其（n=776）一般民眾，年齡 20-25 歲，女性佔 74-81%</span></div>
+  <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">無介入（橫斷面相關研究）</span></div>
+  <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">跨文化比較（加拿大 vs. 土耳其）；性別比較（女性 vs. 男性）</span></div>
+  <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">兩國均顯示創傷→拒絕敏感/體驗迴避/孤獨→社會焦慮路徑；加拿大各創傷類型均預測社焦，土耳其僅情感忽視顯著；女性多數指標顯著高於男性</span></div>
+</div>
+  <p class="utility-reason">💡 釐清文化調節創傷-社焦路徑的關鍵差異，指導跨文化臨床評估與針對性介入（如土耳其族群優先處理情感忽視與羞愧感）。</p>
+  <div class="card-footer">
+    <span class="tag">社會焦慮</span><span class="tag">創傷</span><span class="tag">依附焦慮</span><span class="tag">害怕拒絕</span><span class="tag">情感調節</span><span class="tag">羞愧感</span><span class="tag">集體主義</span>
+    <a href="https://pubmed.ncbi.nlm.nih.gov/41569538/" target="_blank" rel="noopener">閱讀原文 →</a>
+  </div>
+</div>
+<div class="news-card featured">
+  <div class="card-header">
+    <span class="rank-badge">#3</span>
+    <span class="emoji-icon">🧘</span>
+    <span class="utility-mid">中實用性</span>
+  </div>
+  <h3>醫學院面試日的引導意象簡短介入：支持申請者身心健康與真實表現</h3>
+  <p class="journal-source">Medical science educator &middot; Guided Imagery on Interview Day: A Brief Intervention to Support Applicant Wellbeing and Authentic Performance in Medical School Admissions.</p>
+  <p>5 分鐘引導意象介入 567 位醫學院申請者，顯著降低面試焦慮、提升真實感與備妥感，且不影響 MMI 表現分數，驗證超簡短情感調節介入的可行性。</p>
+  <div class="pico-grid">
+  <div class="pico-item"><span class="pico-label">P</span><span class="pico-text">2025-2026 年度醫學院多站式面試申請者（N=567，有效問卷 455-533）</span></div>
+  <div class="pico-item"><span class="pico-label">I</span><span class="pico-text">面試前 5 分鐘引導意象音頻（聚焦平靜、動機連結、真實自我）</span></div>
+  <div class="pico-item"><span class="pico-label">C</span><span class="pico-text">前兩屆無介入歷史對照組（2023-24, 2024-25，各 N≈600）</span></div>
+  <div class="pico-item"><span class="pico-label">O</span><span class="pico-text">介入後立即：焦慮↓、平靜↑、真實感↑；當日結束：多數認為有幫助；MMI 平均分輕微下降但無臨床意義差異，無負面影響</span></div>
+</div>
+  <p class="utility-reason">💡 提供低成本、可擴散的高壓情境情感調節工具，適用於醫療教育、職場入職等場景，但需進一步驗證長期效果與泛化性。</p>
+  <div class="card-footer">
+    <span class="tag">情感調節</span><span class="tag">社會焦慮</span><span class="tag">心理治療</span><span class="tag">自我肯定訓練</span>
+    <a href="https://pubmed.ncbi.nlm.nih.gov/43201262/" target="_blank" rel="noopener">閱讀原文 →</a>
+  </div>
+</div></div>
+
+  <div class="section"><div class="section-title"><span class="section-icon">📚</span>其他值得關注的文獻</div><div class="news-card">
+  <div class="card-header-row">
+    <span class="emoji-sm">🌳</span>
+    <span class="utility-mid utility-sm">中</span>
+  </div>
+  <h3>「我們習慣保持低調」：運用生命樹創意藝術法與 COM-B 模式理解英國南亞裔女性乳房健康行為</h3>
+  <p class="journal-source">BMJ open</p>
+  <p>質性研究揭示南亞裔女性乳房健康行為受文化羞恥、節制規範、家庭責任與醫療歧視經驗共同塑造，宗教教義常被文化規範遮蔽。</p>
+  <div class="card-footer">
+    <span class="tag">集體主義</span><span class="tag">羞愧感</span><span class="tag">性別角色</span><span class="tag">健康行為</span>
+    <a href="https://pubmed.ncbi.nlm.nih.gov/43205947/" target="_blank" rel="noopener">PubMed →</a>
+  </div>
+</div>
+<div class="news-card">
+  <div class="card-header-row">
+    <span class="emoji-sm">📱</span>
+    <span class="utility-mid utility-sm">中</span>
+  </div>
+  <h3>利用移動感測特徵與憂鬱症狀嚴重度的時間關聯建模：複發性重度憂鬱症成人的概念驗證研究</h3>
+  <p class="journal-source">JMIR formative research</p>
+  <p>滾動向量自迴歸模型分析 15 位患者一年數據，識別日常行為（睡眠、活動、手機使用）與憂鬱症狀的動態雙向關聯，推動數位表徵臨床應用。</p>
+  <div class="card-footer">
+    <span class="tag">憂鬱症</span><span class="tag">神經科學</span><span class="tag">數位表徵</span><span class="tag">情感調節</span>
+    <a href="https://pubmed.ncbi.nlm.nih.gov/43204885/" target="_blank" rel="noopener">PubMed →</a>
+  </div>
+</div></div>
+
+  <div class="topic-section section"><div class="section-title"><span class="section-icon">📊</span>主題分佈</div><div class="topic-row">
+  <span class="topic-name">創傷</span>
+  <div class="topic-bar-bg"><div class="topic-bar" style="width:67%"></div></div>
+  <span class="topic-count">2</span>
+</div>
+<div class="topic-row">
+  <span class="topic-name">社會焦慮</span>
+  <div class="topic-bar-bg"><div class="topic-bar" style="width:67%"></div></div>
+  <span class="topic-count">2</span>
+</div>
+<div class="topic-row">
+  <span class="topic-name">人際迎合</span>
+  <div class="topic-bar-bg"><div class="topic-bar" style="width:33%"></div></div>
+  <span class="topic-count">1</span>
+</div>
+<div class="topic-row">
+  <span class="topic-name">依附焦慮</span>
+  <div class="topic-bar-bg"><div class="topic-bar" style="width:33%"></div></div>
+  <span class="topic-count">1</span>
+</div>
+<div class="topic-row">
+  <span class="topic-name">情感調節</span>
+  <div class="topic-bar-bg"><div class="topic-bar" style="width:100%"></div></div>
+  <span class="topic-count">3</span>
+</div>
+<div class="topic-row">
+  <span class="topic-name">複雜性創傷後壓力症候群</span>
+  <div class="topic-bar-bg"><div class="topic-bar" style="width:33%"></div></div>
+  <span class="topic-count">1</span>
+</div>
+<div class="topic-row">
+  <span class="topic-name">集體主義</span>
+  <div class="topic-bar-bg"><div class="topic-bar" style="width:33%"></div></div>
+  <span class="topic-count">1</span>
+</div>
+<div class="topic-row">
+  <span class="topic-name">憂鬱症</span>
+  <div class="topic-bar-bg"><div class="topic-bar" style="width:33%"></div></div>
+  <span class="topic-count">1</span>
+</div></div>
+
+  <div class="keywords-section section"><div class="section-title"><span class="section-icon">🏷️</span>關鍵字</div><div class="keywords"><span class="keyword">創傷</span><span class="keyword">社會焦慮</span><span class="keyword">人際迎合</span><span class="keyword">跨文化</span><span class="keyword">情感調節</span><span class="keyword">簡短介入</span><span class="keyword">數位表徵</span></div></div>
+
+  <div class="links-banner">
+    <a href="https://www.leepsyclinic.com/" class="link-card" target="_blank" rel="noopener">
+      <span class="link-icon">🏥</span>
+      <span><span class="link-text">李政洋身心診所</span><br/><span class="link-desc">專業身心科門診服務</span></span>
+      <span class="link-arrow">→</span>
+    </a>
+    <a href="https://blog.leepsyclinic.com/" class="link-card" target="_blank" rel="noopener">
+      <span class="link-icon">📬</span>
+      <span><span class="link-text">訂閱電子報</span><br/><span class="link-desc">收到最新心理健康資訊</span></span>
+      <span class="link-arrow">→</span>
+    </a>
+    <a href="https://buymeacoffee.com/CYlee" class="link-card" target="_blank" rel="noopener">
+      <span class="link-icon">☕</span>
+      <span><span class="link-text">Buy Me a Coffee</span><br/><span class="link-desc">支持我們繼續產出優質內容</span></span>
+      <span class="link-arrow">→</span>
+    </a>
+  </div>
+
+  <footer>
+    <span>資料來源：PubMed &middot; 分析模型：nvidia/nemotron-3-ultra-550b-a55b</span>
+    <span><a href="https://github.com/u8901006/people-pleasing-personality">GitHub</a></span>
+  </footer>
+</div>
+</body>
+</html>
